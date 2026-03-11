@@ -9,6 +9,12 @@ La cancelación de clientes (churn) representa un problema importante para las e
 
 ---
 
+## Acceso al proyecto
+
+[![Abrir en colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/13xQRNcEvnospdcJTGxI6cuehqN9u3tfE#scrollTo=oXJPTXQIgawe)
+
+---
+
 ## 🧠 Objetivos
 
 * Preparar y limpiar el conjunto de datos para el análisis.
